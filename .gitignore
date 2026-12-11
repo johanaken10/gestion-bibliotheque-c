@@ -1,0 +1,28 @@
+# Fichiers objets et exécutables compilés (C / Windows)
+*.o
+*.obj
+*.exe
+*.out
+*.dll
+*.so
+*.dylib
+
+# Fichiers générés par Dev-C++ (configuration locale et Makefile généré)
+Makefile.win
+*.layout
+*.depend
+
+# Fichiers temporaires et sauvegardes d'éditeurs
+*~
+*.bak
+*.swp
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Dossiers de configuration locale d'autres IDE (VS Code, Code::Blocks, etc.)
+.vscode/
+.idea/
+*.cbp
+bin/
+obj/
